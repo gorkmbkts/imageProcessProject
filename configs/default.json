@@ -1,0 +1,19 @@
+{
+  "scales": [2, 4, 8, 16],
+  "sigmas": [0, 5, 10, 20],
+  "blur_kernel": 5,
+  "blur_sigma": 1.2,
+  "methods": ["nearest", "bilinear", "bicubic", "ibp"],
+  "ibp_iters": 20,
+  "ibp_alpha": 0.2,
+  "save_lr": true,
+  "color_mode": "y",
+  "metrics_mode": "y",
+  "seed": 123,
+  "enable_cnn": false,
+  "cnn_epochs": 2,
+  "cnn_lr": 0.001,
+  "cnn_batch_size": 8,
+  "cnn_num_patches": 200,
+  "cnn_patch_size": 32
+}
